@@ -1,0 +1,30 @@
+/* =============================================
+   RESPONSIVE SPACING ADJUSTMENTS
+   ============================================= */
+
+/* Mobile (up to 640px) */
+@media (max-width: 640px) {
+  .container,
+  .timer-wrapper,
+  .timer-display,
+  .time-input-section,
+  .controls-section,
+  .presets-section {
+    --space-lg: 1rem;
+    --space-xl: 1.5rem;
+    --space-2xl: 2rem;
+  }
+}
+
+/* Large Screens (1920px and above) */
+@media (min-width: 1920px) {
+  .container,
+  .timer-wrapper,
+  .timer-display,
+  .time-input-section,
+  .controls-section,
+  .presets-section {
+    --space-xl: 3rem;
+    --space-2xl: 4rem;
+  }
+}
